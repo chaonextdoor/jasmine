@@ -1,3 +1,5 @@
 .bundle/
 .idea/
 pages_output
+config.bat
+node_modules
