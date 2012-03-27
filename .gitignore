@@ -12,3 +12,5 @@ Gemfile.lock
 pkg/*
 .sass-cache/*
 src/html/.sass-cache/*
+config.bat
+node_modules
